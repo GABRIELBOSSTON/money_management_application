@@ -1,0 +1,268 @@
+    <!DOCTYPE html>
+    <html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Overview - Finance App</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <style>
+            /* Konfigurasi Warna Kustom */
+            :root {
+                --color-primary: #008774; /* Hijau Tosca Gelap seperti di gambar */
+                --color-primary-light: #e0f2f1; /* Background hijau muda */
+                --color-text-dark: #1a1a1a;
+                --color-red: #ff5252;
+                --color-orange: #ff9800;
+                --color-yellow: #fdd835;
+                --color-gray: #f5f5f5;
+            }
+
+            .phone-mockup {
+                width: 375px; 
+                height: 812px; 
+                background-color: white;
+                border-radius: 40px;
+                box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+                overflow: hidden;
+                position: relative;
+                font-family: sans-serif;
+            }
+
+            /* Hide Scrollbar */
+            .no-scrollbar::-webkit-scrollbar {
+                display: none;
+            }
+            .no-scrollbar {
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+            }
+
+            /* Custom Donut Chart using Conic Gradient */
+            .donut-chart {
+                width: 140px;
+                height: 140px;
+                border-radius: 50%;
+                background: conic-gradient(
+                    #ff5252 0% 84%,   /* Bills & Fees */
+                    #ff9800 84% 93%,  /* Food */
+                    #fdd835 93% 96%,  /* Transport */
+                    #fdd835 96% 99%,  /* Groceries */
+                    #f5f5f5 99% 100%
+                );
+                position: relative;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            /* Lubang tengah donut */
+            .donut-chart::after {
+                content: "";
+                width: 60px;
+                height: 60px;
+                background-color: white;
+                border-radius: 50%;
+                position: absolute;
+            }
+        </style>
+    </head>
+    <body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+        <div class="phone-mockup flex flex-col">
+            
+            <div class="flex justify-between items-center px-6 py-3 text-gray-800 text-xs font-bold bg-white z-10">
+                <span>16.15</span>
+                <div class="flex items-center gap-1">
+                    <span>....</span>
+                    <span>🔋</span>
+                </div>
+            </div>
+
+            <div class="flex-grow overflow-y-auto no-scrollbar pb-24">
+                
+                <div class="px-5 pt-2 pb-4">
+                    <div class="flex justify-between items-center mb-4 relative">
+                        <h1 class="text-xl font-bold text-[--color-text-dark] absolute left-1/2 transform -translate-x-1/2">Overview</h1>
+                        
+                        <div class="ml-auto bg-[--color-primary-light] text-[--color-primary] px-3 py-1 rounded-lg text-sm font-bold flex items-center gap-1">
+                            <span>📊 All</span>
+                            <span class="text-xs">▼</span>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-2 overflow-x-auto no-scrollbar mb-4">
+                        <button class="px-4 py-1.5 rounded-full bg-gray-100 text-gray-400 text-sm font-medium whitespace-nowrap">Jul 2025</button>
+                        <button class="px-4 py-1.5 rounded-full bg-gray-100 text-gray-400 text-sm font-medium whitespace-nowrap">Aug 2025</button>
+                        <button class="px-4 py-1.5 rounded-full bg-gray-100 text-gray-400 text-sm font-medium whitespace-nowrap">Sep 2025</button>
+                        <button class="px-4 py-1.5 rounded-full bg-[--color-primary] text-white text-sm font-bold whitespace-nowrap shadow-md">Oct 2025</button>
+                    </div>
+
+                    <div class="flex gap-2 overflow-x-auto no-scrollbar mb-6">
+                        <button class="flex items-center gap-1 px-3 py-1.5 bg-[--color-primary] text-white rounded-lg text-xs font-bold shadow-sm">
+                            <span>📊</span> Stats
+                        </button>
+                        <button class="flex items-center gap-1 px-3 py-1.5 bg-gray-100 text-gray-400 rounded-lg text-xs font-medium">
+                            <span>ılı</span> Insight
+                        </button>
+                        <button class="flex items-center gap-1 px-3 py-1.5 bg-gray-100 text-gray-400 rounded-lg text-xs font-medium">
+                            <span>📅</span> Calendar
+                        </button>
+                        <button class="flex items-center gap-1 px-3 py-1.5 bg-gray-100 text-gray-400 rounded-lg text-xs font-medium">
+                            <span>🔁</span> Recurring
+                        </button>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 mb-6">
+                        <div class="flex justify-between items-center mb-3">
+                            <div class="flex items-center gap-2">
+                                <h2 class="font-bold text-gray-800">Finance Health</h2>
+                                <span class="bg-green-100 text-green-700 text-xs font-bold px-2 py-0.5 rounded">88%</span>
+                            </div>
+                            <span class="border border-green-200 text-green-700 text-xs px-2 py-0.5 rounded-full font-medium">Exceptional</span>
+                        </div>
+
+                        <div class="flex gap-4 items-start">
+                            <div class="border-2 border-green-300 rounded p-0.5 flex gap-0.5 w-24 h-10 items-stretch bg-white">
+                                <div class="flex-1 bg-green-500 rounded-sm"></div>
+                                <div class="flex-1 bg-green-500 rounded-sm"></div>
+                                <div class="flex-1 bg-green-500 rounded-sm"></div>
+                                <div class="flex-1 bg-green-500 rounded-sm"></div>
+                                <div class="flex-1 bg-green-500 rounded-sm"></div>
+                                <div class="flex-1 bg-green-500 rounded-sm"></div>
+                                <div class="flex-1 bg-green-500 rounded-sm"></div>
+                                <div class="flex-1 bg-gray-200 rounded-sm"></div>
+                            </div>
+                            
+                            <div class="flex-1">
+                                <p class="text-xs text-gray-500 leading-tight mb-2">
+                                    Outstanding financial health! Saving 80% with strong asset management.
+                                </p>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-xs text-green-600 font-bold flex items-center gap-1">
+                                        🍏 80% saved
+                                    </span>
+                                    <span class="text-gray-300 text-xs">ⓘ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-end mb-4">
+                            <h2 class="text-lg font-bold text-gray-800">Expenses</h2>
+                            <span class="text-lg font-bold text-gray-800">$ 595</span>
+                        </div>
+
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="relative">
+                                <div class="donut-chart"></div>
+                                <div class="absolute top-2 right-2 bg-white rounded-full p-0.5 shadow-sm border border-gray-100 text-[10px]">🧾</div>
+                                <div class="absolute bottom-4 left-0 bg-white rounded-full p-0.5 shadow-sm border border-gray-100 text-[10px]">🛒</div>
+                            </div>
+
+                            <div class="flex flex-col gap-2 w-1/2 pl-4">
+                                <div class="flex justify-between text-xs">
+                                    <div class="flex items-center gap-2 text-gray-600">
+                                        <span class="w-2 h-2 rounded-full bg-[--color-red]"></span> Bills & Fees
+                                    </div>
+                                    <span class="font-medium text-gray-500">84%</span>
+                                </div>
+                                <div class="flex justify-between text-xs">
+                                    <div class="flex items-center gap-2 text-gray-600">
+                                        <span class="w-2 h-2 rounded-full bg-[--color-orange]"></span> Food & Drink
+                                    </div>
+                                    <span class="font-medium text-gray-500">9%</span>
+                                </div>
+                                <div class="flex justify-between text-xs">
+                                    <div class="flex items-center gap-2 text-gray-600">
+                                        <span class="w-2 h-2 rounded-full bg-[--color-yellow]"></span> Transport
+                                    </div>
+                                    <span class="font-medium text-gray-500">3%</span>
+                                </div>
+                                <div class="flex justify-between text-xs">
+                                    <div class="flex items-center gap-2 text-gray-600">
+                                        <span class="w-2 h-2 rounded-full bg-[--color-yellow]"></span> Groceries
+                                    </div>
+                                    <span class="font-medium text-gray-500">3%</span>
+                                </div>
+                                <div class="flex justify-between text-xs opacity-50">
+                                    <div class="flex items-center gap-2 text-gray-600">
+                                        <span class="w-2 h-2 rounded-full bg-gray-200"></span> ----
+                                    </div>
+                                    <span class="font-medium text-gray-500">0%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-4">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span class="bg-[--color-red] text-white text-xs font-bold px-2 py-1 rounded-md min-w-[45px] text-center">84%</span>
+                                    <span class="text-sm font-bold text-gray-700 flex items-center gap-2">
+                                        <span class="text-[--color-primary]">🧾</span> Bills & Fees
+                                    </span>
+                                </div>
+                                <span class="text-sm font-bold text-gray-700">$ 500</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span class="bg-[--color-orange] text-white text-xs font-bold px-2 py-1 rounded-md min-w-[45px] text-center">9%</span>
+                                    <span class="text-sm font-bold text-gray-700 flex items-center gap-2">
+                                        <span class="text-orange-500">🍔</span> Food & Drink
+                                    </span>
+                                </div>
+                                <span class="text-sm font-bold text-gray-700">$ 55</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span class="bg-[--color-yellow] text-white text-xs font-bold px-2 py-1 rounded-md min-w-[45px] text-center">3%</span>
+                                    <span class="text-sm font-bold text-gray-700 flex items-center gap-2">
+                                        <span class="text-yellow-500">🚌</span> Transport
+                                    </span>
+                                </div>
+                                <span class="text-sm font-bold text-gray-700">$ 20</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <span class="bg-[--color-yellow] text-white text-xs font-bold px-2 py-1 rounded-md min-w-[45px] text-center">3%</span>
+                                    <span class="text-sm font-bold text-gray-700 flex items-center gap-2">
+                                        <span class="text-green-500">🛒</span> Groceries
+                                    </span>
+                                </div>
+                                <span class="text-sm font-bold text-gray-700">$ 20</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border-t border-gray-100 px-6 py-3 flex justify-between items-center z-10">
+                <div class="flex flex-col items-center gap-1 opacity-50 hover:opacity-100 cursor-pointer">
+                    <span class="text-xl">📄</span>
+                    <span class="text-[10px] font-medium text-gray-600">Transactions</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 opacity-50 hover:opacity-100 cursor-pointer">
+                    <span class="text-xl">💰</span>
+                    <span class="text-[10px] font-medium text-gray-600">Budgets</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 text-[--color-primary] cursor-pointer">
+                    <span class="text-xl">📈</span>
+                    <span class="text-[10px] font-bold">Overview</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 opacity-50 hover:opacity-100 cursor-pointer">
+                    <span class="text-xl">💳</span>
+                    <span class="text-[10px] font-medium text-gray-600">Account</span>
+                </div>
+                <div class="flex flex-col items-center gap-1 opacity-50 hover:opacity-100 cursor-pointer">
+                    <span class="text-xl">⚙️</span>
+                    <span class="text-[10px] font-medium text-gray-600">Settings</span>
+                </div>
+            </div>
+
+        </div>
+
+    </body>
+    </html>

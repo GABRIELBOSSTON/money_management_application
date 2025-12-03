@@ -1,0 +1,1395 @@
+ Volume in drive D is New Volume
+ Volume Serial Number is 8459-57B3
+
+ Directory of D:\belejar_flutter
+
+12/03/2025  05:09 AM    <DIR>          .
+11/18/2025  08:15 AM    <DIR>          .idea
+12/03/2025  05:09 AM                 0 daftar_isi_folder.txt
+12/02/2025  02:40 AM    <DIR>          hello_gabe
+               1 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\.idea
+
+11/18/2025  08:15 AM    <DIR>          .
+12/03/2025  05:09 AM    <DIR>          ..
+11/18/2025  07:54 AM                50 .gitignore
+11/18/2025  08:15 AM               705 belejar_flutter.iml
+11/18/2025  07:55 AM    <DIR>          caches
+11/18/2025  08:15 AM    <DIR>          libraries
+11/18/2025  07:54 AM               177 misc.xml
+11/18/2025  07:54 AM               289 modules.xml
+11/18/2025  08:03 AM             2,088 workspace.xml
+               5 File(s)          3,309 bytes
+
+ Directory of D:\belejar_flutter\.idea\caches
+
+11/18/2025  07:55 AM    <DIR>          .
+11/18/2025  08:15 AM    <DIR>          ..
+11/18/2025  07:55 AM            49,986 deviceStreaming.xml
+               1 File(s)         49,986 bytes
+
+ Directory of D:\belejar_flutter\.idea\libraries
+
+11/18/2025  08:15 AM    <DIR>          .
+11/18/2025  08:15 AM    <DIR>          ..
+11/18/2025  08:15 AM             9,592 Dart_Packages.xml
+11/18/2025  08:14 AM             2,680 Dart_SDK.xml
+               2 File(s)         12,272 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe
+
+12/02/2025  02:40 AM    <DIR>          .
+12/03/2025  05:09 AM    <DIR>          ..
+12/02/2025  03:37 AM    <DIR>          .dart_tool
+11/11/2025  08:17 AM               748 .gitignore
+11/11/2025  08:17 AM    <DIR>          .idea
+11/11/2025  08:17 AM             1,706 .metadata
+12/02/2025  02:36 AM               449 analysis_options.yaml
+11/11/2025  08:17 AM    <DIR>          android
+12/03/2025  05:06 AM    <DIR>          build
+11/11/2025  08:17 AM               859 hello_gabe.iml
+11/11/2025  08:17 AM    <DIR>          ios
+12/03/2025  04:27 AM    <DIR>          lib
+11/11/2025  08:17 AM    <DIR>          linux
+11/11/2025  08:17 AM    <DIR>          macos
+12/03/2025  04:02 AM             9,785 pubspec.lock
+12/03/2025  04:02 AM               473 pubspec.yaml
+11/11/2025  08:17 AM               569 README.md
+11/11/2025  08:17 AM    <DIR>          test
+11/11/2025  08:17 AM    <DIR>          web
+11/11/2025  08:17 AM    <DIR>          windows
+               7 File(s)         14,589 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+12/02/2025  03:37 AM    <DIR>          chrome-device
+12/02/2025  02:39 AM    <DIR>          dartpad
+12/03/2025  04:02 AM             9,168 package_config.json
+12/03/2025  04:02 AM             6,631 package_graph.json
+12/03/2025  04:02 AM                 6 version
+               3 File(s)         15,805 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:32 PM    <DIR>          Default
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM            77,824 Account Web Data
+12/02/2025  08:35 PM                 0 Account Web Data-journal
+12/02/2025  08:35 PM            53,248 Affiliation Database
+12/02/2025  08:35 PM                 0 Affiliation Database-journal
+12/02/2025  08:32 PM    <DIR>          AutofillStrikeDatabase
+12/02/2025  08:32 PM    <DIR>          blob_storage
+12/02/2025  08:35 PM                 6 BookmarkMergedSurfaceOrdering
+12/02/2025  08:35 PM            28,672 BrowsingTopicsSiteData
+12/02/2025  08:35 PM                 0 BrowsingTopicsSiteData-journal
+12/02/2025  08:35 PM               414 BrowsingTopicsState
+12/02/2025  08:32 PM    <DIR>          BudgetDatabase
+12/02/2025  08:32 PM    <DIR>          chrome_cart_db
+12/02/2025  08:32 PM    <DIR>          ClientCertificates
+12/02/2025  08:32 PM    <DIR>          commerce_subscription_db
+12/02/2025  08:35 PM            36,864 DIPS
+12/02/2025  08:32 PM    <DIR>          discounts_db
+12/02/2025  08:32 PM    <DIR>          discount_infos_db
+12/02/2025  03:37 AM    <DIR>          Download Service
+12/02/2025  03:37 AM    <DIR>          Extension Rules
+12/02/2025  03:37 AM    <DIR>          Extension Scripts
+12/02/2025  08:32 PM    <DIR>          Extension State
+12/02/2025  08:35 PM            24,576 Favicons
+12/02/2025  08:35 PM                 0 Favicons-journal
+12/02/2025  03:37 AM    <DIR>          Feature Engagement Tracker
+12/02/2025  03:37 AM    <DIR>          GCM Store
+12/02/2025  08:35 PM            16,384 heavy_ad_intervention_opt_out.db
+12/02/2025  08:35 PM                 0 heavy_ad_intervention_opt_out.db-journal
+12/02/2025  08:35 PM           163,840 History
+12/02/2025  08:35 PM                 0 History-journal
+12/02/2025  03:37 AM    <DIR>          Local Storage
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+12/02/2025  08:35 PM            40,960 Login Data
+12/02/2025  08:35 PM            40,960 Login Data For Account
+12/02/2025  08:35 PM                 0 Login Data For Account-journal
+12/02/2025  08:35 PM                 0 Login Data-journal
+12/02/2025  03:37 AM    <DIR>          Network
+12/02/2025  08:35 PM            53,248 Network Action Predictor
+12/02/2025  08:35 PM                 0 Network Action Predictor-journal
+12/02/2025  08:32 PM    <DIR>          optimization_guide_hint_cache_store
+12/02/2025  08:32 PM    <DIR>          parcel_tracking_db
+12/02/2025  08:32 PM    <DIR>          PersistentOriginTrials
+12/02/2025  08:35 PM            11,321 Preferences
+12/02/2025  08:35 PM                33 PreferredApps
+12/02/2025  08:35 PM               180 README
+12/02/2025  03:37 AM    <DIR>          Safe Browsing Network
+12/02/2025  08:35 PM            11,713 Secure Preferences
+12/02/2025  03:37 AM    <DIR>          Segmentation Platform
+12/02/2025  08:35 PM            20,480 ServerCertificate
+12/02/2025  08:35 PM                 0 ServerCertificate-journal
+12/02/2025  03:37 AM    <DIR>          Service Worker
+12/02/2025  08:32 PM    <DIR>          Session Storage
+12/02/2025  08:35 PM    <DIR>          Sessions
+12/02/2025  03:37 AM    <DIR>          Shared Dictionary
+12/02/2025  08:35 PM             4,096 SharedStorage
+12/02/2025  08:32 PM    <DIR>          shared_proto_db
+12/02/2025  08:35 PM            20,480 Shortcuts
+12/02/2025  08:35 PM                 0 Shortcuts-journal
+12/02/2025  08:32 PM    <DIR>          Site Characteristics Database
+12/02/2025  03:37 AM    <DIR>          Sync Data
+12/02/2025  08:35 PM            20,480 Top Sites
+12/02/2025  08:35 PM                 0 Top Sites-journal
+12/02/2025  08:35 PM                84 trusted_vault.pb
+12/02/2025  08:35 PM           141,312 Web Data
+12/02/2025  08:35 PM                 0 Web Data-journal
+12/02/2025  03:37 AM    <DIR>          WebStorage
+              38 File(s)        767,175 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\AutofillStrikeDatabase
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\blob_storage
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:32 PM    <DIR>          384f8a7e-6bf7-4635-aeca-f3ce09f71bf3
+12/02/2025  03:37 AM    <DIR>          e3a7a316-338d-47e9-b309-ff2694918d0e
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\blob_storage\384f8a7e-6bf7-4635-aeca-f3ce09f71bf3
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\blob_storage\e3a7a316-338d-47e9-b309-ff2694918d0e
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\BudgetDatabase
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\chrome_cart_db
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\ClientCertificates
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\commerce_subscription_db
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\discounts_db
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\discount_infos_db
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Download Service
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:32 PM    <DIR>          EntryDB
+12/02/2025  03:37 AM    <DIR>          Files
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Download Service\EntryDB
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Download Service\Files
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Extension Rules
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                76 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               365 LOG
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               5 File(s)            498 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Extension Scripts
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                76 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               369 LOG
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               5 File(s)            502 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Extension State
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM               228 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               404 LOG
+12/02/2025  08:35 PM               406 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               6 File(s)          1,095 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Feature Engagement Tracker
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:32 PM    <DIR>          AvailabilityDB
+12/02/2025  08:32 PM    <DIR>          EventDB
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Feature Engagement Tracker\AvailabilityDB
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Feature Engagement Tracker\EventDB
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\GCM Store
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM               911 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:32 PM    <DIR>          Encryption
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               353 LOG
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               5 File(s)          1,321 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\GCM Store\Encryption
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                 0 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               416 LOG
+12/02/2025  08:35 PM               373 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               6 File(s)            846 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Local Storage
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:32 PM    <DIR>          leveldb
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Local Storage\leveldb
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                19 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               413 LOG
+12/02/2025  08:35 PM               418 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               6 File(s)            907 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Network
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM            20,480 Cookies
+12/02/2025  08:35 PM                 0 Cookies-journal
+12/02/2025  08:35 PM             2,109 Network Persistent State
+12/02/2025  08:35 PM                 0 NetworkDataMigrated
+12/02/2025  08:35 PM            36,864 Reporting and NEL
+12/02/2025  08:35 PM                 0 Reporting and NEL-journal
+12/02/2025  08:35 PM               355 TransportSecurity
+12/02/2025  08:35 PM            36,864 Trust Tokens
+12/02/2025  08:35 PM                 0 Trust Tokens-journal
+               9 File(s)         96,672 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\optimization_guide_hint_cache_store
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\parcel_tracking_db
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\PersistentOriginTrials
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Safe Browsing Network
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM                 0 NetworkDataMigrated
+12/02/2025  08:35 PM            20,480 Safe Browsing Cookies
+12/02/2025  08:35 PM                 0 Safe Browsing Cookies-journal
+               3 File(s)         20,480 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Segmentation Platform
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:32 PM    <DIR>          SegmentInfoDB
+12/02/2025  08:32 PM    <DIR>          SignalDB
+12/02/2025  08:32 PM    <DIR>          SignalStorageConfigDB
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Segmentation Platform\SegmentInfoDB
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Segmentation Platform\SignalDB
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Segmentation Platform\SignalStorageConfigDB
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM                 0 LOG
+12/02/2025  08:35 PM                 0 LOG.old
+               3 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Service Worker
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:32 PM    <DIR>          Database
+12/02/2025  03:37 AM    <DIR>          ScriptCache
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Service Worker\Database
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM             1,263 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               420 LOG
+12/02/2025  08:35 PM               422 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               6 File(s)          2,162 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Service Worker\ScriptCache
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM               472 2cc80dabc69f58b6_0
+12/02/2025  08:35 PM            10,353 4cb013792b196a35_0
+12/02/2025  08:35 PM             7,153 4cb013792b196a35_1
+12/02/2025  08:35 PM                24 index
+12/02/2025  03:37 AM    <DIR>          index-dir
+               4 File(s)         18,002 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Service Worker\ScriptCache\index-dir
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                96 the-real-index
+               1 File(s)             96 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Session Storage
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM               715 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               401 LOG
+12/02/2025  08:35 PM               406 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               6 File(s)          1,579 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Sessions
+
+12/02/2025  08:35 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:32 PM             3,263 Session_13409095010384700
+12/02/2025  08:35 PM             3,047 Session_13409155958973656
+12/02/2025  08:35 PM             3,081 Session_13409156074003102
+12/02/2025  08:32 PM             1,955 Tabs_13409095061182115
+12/02/2025  08:35 PM             3,899 Tabs_13409155959148880
+12/02/2025  08:35 PM             5,843 Tabs_13409156074175079
+               6 File(s)         21,088 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Shared Dictionary
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  03:37 AM    <DIR>          cache
+12/02/2025  08:35 PM            45,056 db
+12/02/2025  08:35 PM                 0 db-journal
+               2 File(s)         45,056 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Shared Dictionary\cache
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                24 index
+12/02/2025  03:37 AM    <DIR>          index-dir
+               1 File(s)             24 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Shared Dictionary\cache\index-dir
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM                48 the-real-index
+               1 File(s)             48 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\shared_proto_db
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM           201,573 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               404 LOG
+12/02/2025  08:35 PM               406 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+12/02/2025  08:32 PM    <DIR>          metadata
+               6 File(s)        202,440 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\shared_proto_db\metadata
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM             1,174 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               422 LOG
+12/02/2025  08:35 PM               424 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               6 File(s)          2,077 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Site Characteristics Database
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM               256 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               432 LOG
+12/02/2025  08:35 PM               434 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               6 File(s)          1,179 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Sync Data
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:32 PM    <DIR>          LevelDB
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\Sync Data\LevelDB
+
+12/02/2025  08:32 PM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  08:35 PM               118 000003.log
+12/02/2025  08:35 PM                16 CURRENT
+12/02/2025  08:35 PM                 0 LOCK
+12/02/2025  08:35 PM               408 LOG
+12/02/2025  08:35 PM               410 LOG.old
+12/02/2025  08:35 PM                41 MANIFEST-000001
+               6 File(s)            993 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\chrome-device\Default\WebStorage
+
+12/02/2025  03:37 AM    <DIR>          .
+12/02/2025  08:32 PM    <DIR>          ..
+12/02/2025  08:35 PM            40,960 QuotaManager
+12/02/2025  08:35 PM                 0 QuotaManager-journal
+               2 File(s)         40,960 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.dart_tool\dartpad
+
+12/02/2025  02:39 AM    <DIR>          .
+12/02/2025  03:37 AM    <DIR>          ..
+12/02/2025  02:39 AM               135 web_plugin_registrant.dart
+               1 File(s)            135 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.idea
+
+11/11/2025  08:17 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          libraries
+11/11/2025  08:17 AM               405 modules.xml
+11/11/2025  08:17 AM    <DIR>          runConfigurations
+11/11/2025  08:17 AM             1,553 workspace.xml
+               2 File(s)          1,958 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.idea\libraries
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM             1,410 Dart_SDK.xml
+11/11/2025  08:17 AM               614 KotlinJavaRuntime.xml
+               2 File(s)          2,024 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\.idea\runConfigurations
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM               276 main_dart.xml
+               1 File(s)            276 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android
+
+11/11/2025  08:17 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+09/27/2025  10:32 PM               267 .gitignore
+11/11/2025  08:17 AM    <DIR>          app
+11/11/2025  08:17 AM               561 build.gradle.kts
+11/11/2025  08:17 AM    <DIR>          gradle
+11/11/2025  08:17 AM               169 gradle.properties
+11/11/2025  08:17 AM             4,971 gradlew
+11/11/2025  08:17 AM             2,404 gradlew.bat
+11/11/2025  08:17 AM             1,630 hello_gabe_android.iml
+11/11/2025  08:17 AM               127 local.properties
+11/11/2025  08:17 AM               796 settings.gradle.kts
+               8 File(s)         10,925 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM             1,436 build.gradle.kts
+11/11/2025  08:17 AM    <DIR>          src
+               1 File(s)          1,436 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          debug
+11/11/2025  08:17 AM    <DIR>          main
+11/11/2025  08:17 AM    <DIR>          profile
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\debug
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM               385 AndroidManifest.xml
+               1 File(s)            385 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM             2,243 AndroidManifest.xml
+11/11/2025  08:17 AM    <DIR>          java
+11/11/2025  08:17 AM    <DIR>          kotlin
+11/11/2025  08:17 AM    <DIR>          res
+               1 File(s)          2,243 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\java
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          io
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\java\io
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          flutter
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\java\io\flutter
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          plugins
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\java\io\flutter\plugins
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM               516 GeneratedPluginRegistrant.java
+               1 File(s)            516 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\kotlin
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          com
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\kotlin\com
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          example
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\kotlin\com\example
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          hello_gabe
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\kotlin\com\example\hello_gabe
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM               129 MainActivity.kt
+               1 File(s)            129 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          drawable
+11/11/2025  08:17 AM    <DIR>          drawable-v21
+11/11/2025  08:17 AM    <DIR>          mipmap-hdpi
+11/11/2025  08:17 AM    <DIR>          mipmap-mdpi
+11/11/2025  08:17 AM    <DIR>          mipmap-xhdpi
+11/11/2025  08:17 AM    <DIR>          mipmap-xxhdpi
+11/11/2025  08:17 AM    <DIR>          mipmap-xxxhdpi
+11/11/2025  08:17 AM    <DIR>          values
+11/11/2025  08:17 AM    <DIR>          values-night
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\drawable
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               446 launch_background.xml
+               1 File(s)            446 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\drawable-v21
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               450 launch_background.xml
+               1 File(s)            450 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\mipmap-hdpi
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               544 ic_launcher.png
+               1 File(s)            544 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\mipmap-mdpi
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               442 ic_launcher.png
+               1 File(s)            442 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\mipmap-xhdpi
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               721 ic_launcher.png
+               1 File(s)            721 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\mipmap-xxhdpi
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             1,031 ic_launcher.png
+               1 File(s)          1,031 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\mipmap-xxxhdpi
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             1,443 ic_launcher.png
+               1 File(s)          1,443 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\values
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             1,014 styles.xml
+               1 File(s)          1,014 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\main\res\values-night
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             1,013 styles.xml
+               1 File(s)          1,013 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\app\src\profile
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM               385 AndroidManifest.xml
+               1 File(s)            385 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\gradle
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          wrapper
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\android\gradle\wrapper
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM            53,636 gradle-wrapper.jar
+11/11/2025  08:17 AM               206 gradle-wrapper.properties
+               2 File(s)         53,842 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build
+
+12/03/2025  05:06 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+12/03/2025  04:47 AM        52,606,880 7e4aebe516b998635f34742713e086a8.cache.dill.track.dill
+12/02/2025  02:40 AM    <DIR>          a2307292e702212d1f4e8eedbf64186e
+12/03/2025  05:06 AM    <DIR>          flutter_assets
+               1 File(s)     52,606,880 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\a2307292e702212d1f4e8eedbf64186e
+
+12/02/2025  02:40 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/03/2025  05:06 AM                26 gen_dart_plugin_registrant.stamp
+12/03/2025  05:06 AM                26 gen_localizations.stamp
+12/02/2025  02:40 AM                26 _composite.stamp
+               3 File(s)             78 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/03/2025  05:06 AM               612 AssetManifest.bin
+12/03/2025  05:06 AM               818 AssetManifest.bin.json
+12/03/2025  05:06 AM               583 AssetManifest.json
+12/03/2025  05:06 AM               724 FontManifest.json
+12/03/2025  05:06 AM    <DIR>          fonts
+12/03/2025  05:06 AM         1,705,541 NOTICES
+12/03/2025  05:06 AM    <DIR>          packages
+12/03/2025  05:06 AM    <DIR>          shaders
+               5 File(s)      1,708,278 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets\fonts
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+09/27/2025  10:29 PM         1,645,184 MaterialIcons-Regular.otf
+               1 File(s)      1,645,184 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets\packages
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/03/2025  05:06 AM    <DIR>          cupertino_icons
+12/03/2025  05:06 AM    <DIR>          font_awesome_flutter
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets\packages\cupertino_icons
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/03/2025  05:06 AM    <DIR>          assets
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets\packages\cupertino_icons\assets
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/02/2025  02:36 AM           257,628 CupertinoIcons.ttf
+               1 File(s)        257,628 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets\packages\font_awesome_flutter
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/03/2025  05:06 AM    <DIR>          lib
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets\packages\font_awesome_flutter\lib
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/03/2025  05:06 AM    <DIR>          fonts
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets\packages\font_awesome_flutter\lib\fonts
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/02/2025  02:37 AM           199,352 Font-Awesome-7-Brands-Regular-400.otf
+12/02/2025  02:37 AM            87,332 Font-Awesome-7-Free-Regular-400.otf
+12/02/2025  02:37 AM           410,592 Font-Awesome-7-Free-Solid-900.otf
+               3 File(s)        697,276 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\build\flutter_assets\shaders
+
+12/03/2025  05:06 AM    <DIR>          .
+12/03/2025  05:06 AM    <DIR>          ..
+12/03/2025  05:06 AM             8,867 ink_sparkle.frag
+               1 File(s)          8,867 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios
+
+11/11/2025  08:17 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+09/27/2025  10:32 PM               603 .gitignore
+12/02/2025  02:39 AM    <DIR>          Flutter
+11/11/2025  08:17 AM    <DIR>          Runner
+11/11/2025  08:17 AM    <DIR>          Runner.xcodeproj
+11/11/2025  08:17 AM    <DIR>          Runner.xcworkspace
+11/11/2025  08:17 AM    <DIR>          RunnerTests
+               1 File(s)            603 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Flutter
+
+12/02/2025  02:39 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               800 AppFrameworkInfo.plist
+09/27/2025  10:32 PM                31 Debug.xcconfig
+12/02/2025  02:39 AM    <DIR>          ephemeral
+12/02/2025  02:39 AM               557 flutter_export_environment.sh
+12/02/2025  02:39 AM               527 Generated.xcconfig
+09/27/2025  10:32 PM                31 Release.xcconfig
+               5 File(s)          1,946 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Flutter\ephemeral
+
+12/02/2025  02:39 AM    <DIR>          .
+12/02/2025  02:39 AM    <DIR>          ..
+12/02/2025  02:39 AM               108 flutter_lldbinit
+12/02/2025  02:39 AM             1,276 flutter_lldb_helper.py
+               2 File(s)          1,384 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               404 AppDelegate.swift
+11/11/2025  08:17 AM    <DIR>          Assets.xcassets
+11/11/2025  08:17 AM    <DIR>          Base.lproj
+11/11/2025  08:17 AM               378 GeneratedPluginRegistrant.h
+11/11/2025  08:17 AM               225 GeneratedPluginRegistrant.m
+11/11/2025  08:17 AM             1,696 Info.plist
+09/27/2025  10:32 PM                39 Runner-Bridging-Header.h
+               5 File(s)          2,742 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner\Assets.xcassets
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          AppIcon.appiconset
+11/11/2025  08:17 AM    <DIR>          LaunchImage.imageset
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner\Assets.xcassets\AppIcon.appiconset
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             2,641 Contents.json
+10/20/2025  08:04 PM            10,932 Icon-App-1024x1024@1x.png
+10/20/2025  08:04 PM               295 Icon-App-20x20@1x.png
+10/20/2025  08:04 PM               406 Icon-App-20x20@2x.png
+10/20/2025  08:04 PM               450 Icon-App-20x20@3x.png
+10/20/2025  08:04 PM               282 Icon-App-29x29@1x.png
+10/20/2025  08:04 PM               462 Icon-App-29x29@2x.png
+10/20/2025  08:04 PM               704 Icon-App-29x29@3x.png
+10/20/2025  08:04 PM               406 Icon-App-40x40@1x.png
+10/20/2025  08:04 PM               586 Icon-App-40x40@2x.png
+10/20/2025  08:04 PM               862 Icon-App-40x40@3x.png
+10/20/2025  08:04 PM               862 Icon-App-60x60@2x.png
+10/20/2025  08:04 PM             1,674 Icon-App-60x60@3x.png
+10/20/2025  08:04 PM               762 Icon-App-76x76@1x.png
+10/20/2025  08:04 PM             1,226 Icon-App-76x76@2x.png
+10/20/2025  08:04 PM             1,418 Icon-App-83.5x83.5@2x.png
+              16 File(s)         23,968 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner\Assets.xcassets\LaunchImage.imageset
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               414 Contents.json
+10/20/2025  08:04 PM                68 LaunchImage.png
+10/20/2025  08:04 PM                68 LaunchImage@2x.png
+10/20/2025  08:04 PM                68 LaunchImage@3x.png
+09/27/2025  10:32 PM               340 README.md
+               5 File(s)            958 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner\Base.lproj
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             2,414 LaunchScreen.storyboard
+09/27/2025  10:32 PM             1,631 Main.storyboard
+               2 File(s)          4,045 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner.xcodeproj
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM            24,276 project.pbxproj
+11/11/2025  08:17 AM    <DIR>          project.xcworkspace
+11/11/2025  08:17 AM    <DIR>          xcshareddata
+               1 File(s)         24,276 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner.xcodeproj\project.xcworkspace
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               142 contents.xcworkspacedata
+11/11/2025  08:17 AM    <DIR>          xcshareddata
+               1 File(s)            142 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner.xcodeproj\project.xcworkspace\xcshareddata
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               246 IDEWorkspaceChecks.plist
+09/27/2025  10:32 PM               234 WorkspaceSettings.xcsettings
+               2 File(s)            480 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner.xcodeproj\xcshareddata
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          xcschemes
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner.xcodeproj\xcshareddata\xcschemes
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM             3,934 Runner.xcscheme
+               1 File(s)          3,934 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner.xcworkspace
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               159 contents.xcworkspacedata
+11/11/2025  08:17 AM    <DIR>          xcshareddata
+               1 File(s)            159 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\Runner.xcworkspace\xcshareddata
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               246 IDEWorkspaceChecks.plist
+09/27/2025  10:32 PM               234 WorkspaceSettings.xcsettings
+               2 File(s)            480 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\ios\RunnerTests
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM               297 RunnerTests.swift
+               1 File(s)            297 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\lib
+
+12/03/2025  04:27 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+12/03/2025  04:28 AM               575 main.dart
+12/03/2025  04:43 AM             3,469 main_wrapper.dart
+12/02/2025  03:31 AM    <DIR>          page
+12/02/2025  03:24 AM    <DIR>          screens
+               2 File(s)          4,044 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\lib\page
+
+12/02/2025  03:31 AM    <DIR>          .
+12/03/2025  04:27 AM    <DIR>          ..
+12/02/2025  03:26 AM               944 ai_page.dart
+12/03/2025  04:58 AM             9,070 budgets_page.dart
+12/03/2025  04:47 AM            32,685 finance_home_page.dart
+12/03/2025  04:57 AM            13,078 login.dart
+12/02/2025  03:26 AM             1,064 profile_page.dart
+12/03/2025  05:05 AM             2,909 settings_page.dart
+12/03/2025  04:40 AM            17,698 signup.dart
+12/03/2025  05:05 AM            19,654 stats_page.dart
+12/03/2025  04:35 AM            14,541 tes.html
+               9 File(s)        111,643 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\lib\screens
+
+12/02/2025  03:24 AM    <DIR>          .
+12/03/2025  04:27 AM    <DIR>          ..
+12/02/2025  03:29 AM               487 bill_page.dart
+12/02/2025  03:29 AM               478 more_page.dart
+12/02/2025  03:29 AM               480 topup_page.dart
+12/02/2025  03:29 AM               490 transfer_page.dart
+               4 File(s)          1,935 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\linux
+
+11/11/2025  08:17 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+09/27/2025  10:32 PM                19 .gitignore
+11/11/2025  08:17 AM             4,887 CMakeLists.txt
+12/03/2025  03:21 AM    <DIR>          flutter
+11/11/2025  08:17 AM    <DIR>          runner
+               2 File(s)          4,906 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\linux\flutter
+
+12/03/2025  03:21 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             2,903 CMakeLists.txt
+12/03/2025  03:21 AM    <DIR>          ephemeral
+11/11/2025  08:17 AM               739 generated_plugins.cmake
+11/11/2025  08:17 AM               161 generated_plugin_registrant.cc
+11/11/2025  08:17 AM               303 generated_plugin_registrant.h
+               4 File(s)          4,106 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\linux\flutter\ephemeral
+
+12/03/2025  03:21 AM    <DIR>          .
+12/03/2025  03:21 AM    <DIR>          ..
+12/03/2025  03:21 AM    <DIR>          .plugin_symlinks
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\linux\flutter\ephemeral\.plugin_symlinks
+
+12/03/2025  03:21 AM    <DIR>          .
+12/03/2025  03:21 AM    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\linux\runner
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             1,000 CMakeLists.txt
+09/27/2025  10:32 PM               186 main.cc
+11/11/2025  08:17 AM             5,496 my_application.cc
+09/27/2025  10:32 PM               406 my_application.h
+               4 File(s)          7,088 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos
+
+11/11/2025  08:17 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+09/27/2025  10:32 PM                96 .gitignore
+12/02/2025  02:39 AM    <DIR>          Flutter
+11/11/2025  08:17 AM    <DIR>          Runner
+11/11/2025  08:17 AM    <DIR>          Runner.xcodeproj
+11/11/2025  08:17 AM    <DIR>          Runner.xcworkspace
+11/11/2025  08:17 AM    <DIR>          RunnerTests
+               1 File(s)             96 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Flutter
+
+12/02/2025  02:39 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+12/02/2025  02:39 AM    <DIR>          ephemeral
+09/27/2025  10:32 PM                49 Flutter-Debug.xcconfig
+09/27/2025  10:32 PM                49 Flutter-Release.xcconfig
+11/11/2025  08:17 AM               147 GeneratedPluginRegistrant.swift
+               3 File(s)            245 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Flutter\ephemeral
+
+12/02/2025  02:39 AM    <DIR>          .
+12/02/2025  02:39 AM    <DIR>          ..
+12/02/2025  02:39 AM               420 Flutter-Generated.xcconfig
+12/02/2025  02:39 AM               519 flutter_export_environment.sh
+               2 File(s)            939 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               324 AppDelegate.swift
+11/11/2025  08:17 AM    <DIR>          Assets.xcassets
+11/11/2025  08:17 AM    <DIR>          Base.lproj
+11/11/2025  08:17 AM    <DIR>          Configs
+09/27/2025  10:32 PM               360 DebugProfile.entitlements
+09/27/2025  10:32 PM             1,092 Info.plist
+09/27/2025  10:32 PM               403 MainFlutterWindow.swift
+09/27/2025  10:32 PM               248 Release.entitlements
+               5 File(s)          2,427 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner\Assets.xcassets
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          AppIcon.appiconset
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner\Assets.xcassets\AppIcon.appiconset
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+10/20/2025  08:04 PM           102,994 app_icon_1024.png
+10/20/2025  08:04 PM             5,680 app_icon_128.png
+10/20/2025  08:04 PM               520 app_icon_16.png
+10/20/2025  08:04 PM            14,142 app_icon_256.png
+10/20/2025  08:04 PM             1,066 app_icon_32.png
+10/20/2025  08:04 PM            36,406 app_icon_512.png
+10/20/2025  08:04 PM             2,218 app_icon_64.png
+09/27/2025  10:32 PM             1,359 Contents.json
+               8 File(s)        164,385 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner\Base.lproj
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM            24,072 MainMenu.xib
+               1 File(s)         24,072 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner\Configs
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM               620 AppInfo.xcconfig
+09/27/2025  10:32 PM                79 Debug.xcconfig
+09/27/2025  10:32 PM                81 Release.xcconfig
+09/27/2025  10:32 PM               593 Warnings.xcconfig
+               4 File(s)          1,373 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner.xcodeproj
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM            27,087 project.pbxproj
+11/11/2025  08:17 AM    <DIR>          project.xcworkspace
+11/11/2025  08:17 AM    <DIR>          xcshareddata
+               1 File(s)         27,087 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner.xcodeproj\project.xcworkspace
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          xcshareddata
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner.xcodeproj\project.xcworkspace\xcshareddata
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               246 IDEWorkspaceChecks.plist
+               1 File(s)            246 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner.xcodeproj\xcshareddata
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM    <DIR>          xcschemes
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner.xcodeproj\xcshareddata\xcschemes
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM             3,798 Runner.xcscheme
+               1 File(s)          3,798 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner.xcworkspace
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               159 contents.xcworkspacedata
+11/11/2025  08:17 AM    <DIR>          xcshareddata
+               1 File(s)            159 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\Runner.xcworkspace\xcshareddata
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM               246 IDEWorkspaceChecks.plist
+               1 File(s)            246 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\macos\RunnerTests
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+11/11/2025  08:17 AM               302 RunnerTests.swift
+               1 File(s)            302 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\test
+
+11/11/2025  08:17 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+11/11/2025  08:17 AM             1,091 widget_test.dart
+               1 File(s)          1,091 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\web
+
+11/11/2025  08:17 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+09/27/2025  10:32 PM               917 favicon.png
+11/11/2025  08:17 AM    <DIR>          icons
+11/11/2025  08:17 AM             1,256 index.html
+11/11/2025  08:17 AM               951 manifest.json
+               3 File(s)          3,124 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\web\icons
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             5,292 Icon-192.png
+09/27/2025  10:32 PM             8,252 Icon-512.png
+10/20/2025  08:04 PM             5,594 Icon-maskable-192.png
+10/20/2025  08:04 PM            20,998 Icon-maskable-512.png
+               4 File(s)         40,136 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\windows
+
+11/11/2025  08:17 AM    <DIR>          .
+12/02/2025  02:40 AM    <DIR>          ..
+09/27/2025  10:32 PM               308 .gitignore
+11/11/2025  08:17 AM             4,264 CMakeLists.txt
+12/03/2025  03:21 AM    <DIR>          flutter
+11/11/2025  08:17 AM    <DIR>          runner
+               2 File(s)          4,572 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\windows\flutter
+
+12/03/2025  03:21 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             3,851 CMakeLists.txt
+12/03/2025  03:21 AM    <DIR>          ephemeral
+11/11/2025  08:17 AM               743 generated_plugins.cmake
+11/11/2025  08:17 AM               164 generated_plugin_registrant.cc
+11/11/2025  08:17 AM               302 generated_plugin_registrant.h
+               4 File(s)          5,060 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\windows\flutter\ephemeral
+
+12/03/2025  03:21 AM    <DIR>          .
+12/03/2025  03:21 AM    <DIR>          ..
+12/03/2025  03:21 AM    <DIR>          .plugin_symlinks
+12/03/2025  03:21 AM             1,362 generated_config.cmake
+               1 File(s)          1,362 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\windows\flutter\ephemeral\.plugin_symlinks
+
+12/03/2025  03:21 AM    <DIR>          .
+12/03/2025  03:21 AM    <DIR>          ..
+               0 File(s)              0 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\windows\runner
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+09/27/2025  10:32 PM             1,836 CMakeLists.txt
+09/27/2025  10:32 PM             2,193 flutter_window.cpp
+09/27/2025  10:32 PM               961 flutter_window.h
+11/11/2025  08:17 AM             1,306 main.cpp
+09/27/2025  10:32 PM               448 resource.h
+11/11/2025  08:17 AM    <DIR>          resources
+09/27/2025  10:32 PM               616 runner.exe.manifest
+11/11/2025  08:17 AM             3,158 Runner.rc
+09/27/2025  10:32 PM             1,862 utils.cpp
+09/27/2025  10:32 PM               691 utils.h
+09/27/2025  10:32 PM             8,822 win32_window.cpp
+09/27/2025  10:32 PM             3,624 win32_window.h
+              11 File(s)         25,517 bytes
+
+ Directory of D:\belejar_flutter\hello_gabe\windows\runner\resources
+
+11/11/2025  08:17 AM    <DIR>          .
+11/11/2025  08:17 AM    <DIR>          ..
+10/20/2025  08:04 PM            33,772 app_icon.ico
+               1 File(s)         33,772 bytes
+
+     Total Files Listed:
+             376 File(s)     58,865,855 bytes
+             433 Dir(s)  104,403,595,264 bytes free
