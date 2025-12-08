@@ -5,7 +5,7 @@ publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.9.2
+  sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
   flutter:
@@ -14,8 +14,14 @@ dependencies:
   cupertino_icons: ^1.0.8
   flutter_svg: ^2.0.10+1
   font_awesome_flutter: ^10.7.0
-  intl: ^0.19.0
-  fl_chart: ^0.68.0   # <<< INI HARUS DI SINI, BUKAN DI BAWAH flutter:
+  intl: ^0.20.2
+  fl_chart: ^0.68.0
+
+  # Firebase
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  google_sign_in: ^6.2.1
 
 dev_dependencies:
   flutter_test:

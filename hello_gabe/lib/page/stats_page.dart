@@ -1,656 +1,349 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
 import 'dart:math' as math;
 
-class StatsPage extends StatelessWidget {
+class StatsPage extends StatefulWidget {
   const StatsPage({super.key});
 
-  // Konfigurasi Warna sesuai CSS
-  static const Color colorPrimary = Color(0xFF008774); // Hijau Tosca
-  static const Color colorPrimaryLight = Color(0xFFE0F2F1);
-  static const Color colorTextDark = Color(0xFF1A1A1A);
-  static const Color colorRed = Color(0xFFFF5252);
-  static const Color colorOrange = Color(0xFFFF9800);
-  static const Color colorYellow = Color(0xFFFDD835);
-  static const Color colorGrayBg = Color(0xFFF5F5F5);
+  @override
+  State<StatsPage> createState() => _StatsPageState();
+}
+
+class _StatsPageState extends State<StatsPage> {
+  // Warna-warna
+  final Color primaryColor = const Color(0xFF189E90);
+  final Color bgColor = const Color(0xFFF4F7F6);
+
+  // Kategori & Warna (Disamakan dengan Home Page)
+  final Map<String, Color> categoryColors = {
+    'Food': Color(0xFFFF9F43),
+    'Food & Drink': Color(0xFFFF9F43),
+    'Transport': Color(0xFFFF6B6B),
+    'Shopping': Color(0xFF2ECCC7),
+    'Groceries': Color(0xFF2ECCC7),
+    'Bills': Color(0xFF5F27CD),
+    'Bill': Color(0xFF5F27CD),
+    'Housing': Color(0xFF54A0FF),
+    'Fun': Color(0xFFFF9FF3),
+    'Entertainment': Color(0xFFFF9FF3),
+    'Travel': Color(0xFF00D2D3),
+    'Salary': Color(0xFF1DD1A1),
+    'Other': Color(0xFFA5B1C2),
+  };
+
+  // Stream Query yang SAMA PERSIS dengan Home Page
+  Stream<QuerySnapshot> _getTransactionsStream() {
+    final user = FirebaseAuth.instance.currentUser;
+    if (user != null) {
+      return FirebaseFirestore.instance
+          .collection('users')
+          .doc(user.uid)
+          .collection('transactions')
+          .orderBy('date',
+              descending: true) // Hanya urutkan, jangan filter dulu
+          .snapshots();
+    }
+    return const Stream.empty();
+  }
+
+  // Helper Format Rupiah
+  String formatCurrency(double amount) {
+    return NumberFormat.currency(
+      locale: 'id_ID',
+      symbol: 'Rp ',
+      decimalDigits: 0,
+    ).format(amount);
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white, // Background utama putih sesuai desain
-      body: SafeArea(
-        child: Column(
-          children: [
-            // 1. Header (Jam & Baterai - Mockup Style)
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  const Text(
-                    "16.15",
-                    style: TextStyle(
-                      fontSize: 12,
-                      fontWeight: FontWeight.bold,
-                      color: Colors.black87,
-                    ),
-                  ),
-                  Row(
-                    children: const [
-                      Text("....", style: TextStyle(fontSize: 12)),
-                      Text(" 🔋", style: TextStyle(fontSize: 12)),
+      backgroundColor: bgColor,
+      appBar: AppBar(
+        title: const Text("Statistics Analysis",
+            style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold)),
+        backgroundColor: Colors.white,
+        elevation: 0,
+        centerTitle: true,
+      ),
+      body: StreamBuilder<QuerySnapshot>(
+        stream: _getTransactionsStream(),
+        builder: (context, snapshot) {
+          if (snapshot.hasError) {
+            return Center(child: Text('Error: ${snapshot.error}'));
+          }
+          if (!snapshot.hasData) {
+            return const Center(child: CircularProgressIndicator());
+          }
+
+          // --- PROSES DATA DI SINI (MEMORY) ---
+          // Ini menjamin data pasti terbaca jika di Home Page ada
+
+          final docs = snapshot.data!.docs;
+
+          if (docs.isEmpty) {
+            return const Center(child: Text("Belum ada data transaksi."));
+          }
+
+          double totalIncome = 0;
+          double totalExpense = 0;
+          Map<String, double> categoryMap = {};
+
+          // Kita filter data bulan ini saja secara manual
+          String currentMonth = DateFormat('yyyy-MM').format(DateTime.now());
+
+          for (var doc in docs) {
+            final data = doc.data() as Map<String, dynamic>;
+
+            // 1. Ambil Tanggal
+            String dateStr = data['date'] ?? '';
+            // Jika tanggal tidak mengandung bulan ini, skip (opsional, bisa dihapus jika mau All Time)
+            if (!dateStr.startsWith(currentMonth)) continue;
+
+            // 2. Ambil Amount (Aman dari String/Int/Double)
+            double amount = 0;
+            var rawAmount = data['amount'];
+            if (rawAmount is num) {
+              amount = rawAmount.toDouble();
+            } else if (rawAmount is String) {
+              String clean = rawAmount.replaceAll(RegExp(r'[^0-9]'), '');
+              amount = double.tryParse(clean) ?? 0;
+            }
+
+            // 3. Cek Tipe
+            String type = (data['type'] ?? '').toString().toLowerCase();
+            String category = data['category'] ?? 'Other';
+
+            if (type == 'income') {
+              totalIncome += amount;
+            } else if (type == 'expense') {
+              totalExpense += amount;
+              // Grouping Category
+              categoryMap[category] = (categoryMap[category] ?? 0) + amount;
+            }
+          }
+
+          // Hitung Sisa Saldo Bulan Ini
+          double balance = totalIncome - totalExpense;
+
+          // Siapkan data grafik
+          List<Map<String, dynamic>> chartData = categoryMap.entries.map((e) {
+            return {
+              'name': e.key,
+              'amount': e.value,
+              'percent':
+                  totalExpense > 0 ? (e.value / totalExpense) * 100 : 0.0,
+              'color': categoryColors[e.key] ?? Colors.grey,
+            };
+          }).toList();
+
+          // Urutkan dari terbesar
+          chartData.sort((a, b) =>
+              (b['amount'] as double).compareTo(a['amount'] as double));
+
+          return SingleChildScrollView(
+            padding: const EdgeInsets.all(20),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // 1. KARTU SALDO BULAN INI
+                Container(
+                  padding: const EdgeInsets.all(20),
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                        colors: [Color(0xFF0F9B8E), primaryColor]),
+                    borderRadius: BorderRadius.circular(20),
+                    boxShadow: [
+                      BoxShadow(
+                          color: primaryColor.withOpacity(0.3),
+                          blurRadius: 10,
+                          offset: Offset(0, 5))
                     ],
                   ),
-                ],
-              ),
-            ),
-
-            // Konten Scrollable
-            Expanded(
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 30),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    // 2. Title & Dropdown
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        const SizedBox(
-                          width: 60,
-                        ), // Spacer agar Title di tengah
-                        const Text(
-                          "Overview",
-                          style: TextStyle(
-                            fontSize: 20,
-                            fontWeight: FontWeight.bold,
-                            color: colorTextDark,
-                          ),
-                        ),
-                        Container(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 12,
-                            vertical: 6,
-                          ),
-                          decoration: BoxDecoration(
-                            color: colorPrimaryLight,
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                          child: Row(
-                            children: const [
-                              Text(
-                                "📊 All",
-                                style: TextStyle(
-                                  color: colorPrimary,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 12,
-                                ),
-                              ),
-                              SizedBox(width: 4),
-                              Icon(
-                                Icons.arrow_drop_down,
-                                color: colorPrimary,
-                                size: 16,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-
-                    const SizedBox(height: 20),
-
-                    // 3. Month Scroll
-                    SingleChildScrollView(
-                      scrollDirection: Axis.horizontal,
-                      child: Row(
-                        children:
-                            [
-                              "Jul 2025",
-                              "Aug 2025",
-                              "Sep 2025",
-                              "Oct 2025",
-                            ].map((m) {
-                              bool active = m == "Oct 2025";
-                              return Container(
-                                margin: const EdgeInsets.only(right: 8),
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 20,
-                                  vertical: 10,
-                                ),
-                                decoration: BoxDecoration(
-                                  color: active ? colorPrimary : colorGrayBg,
-                                  borderRadius: BorderRadius.circular(30),
-                                  boxShadow: active
-                                      ? [
-                                          BoxShadow(
-                                            color: colorPrimary.withOpacity(
-                                              0.3,
-                                            ),
-                                            blurRadius: 8,
-                                            offset: const Offset(0, 2),
-                                          ),
-                                        ]
-                                      : [],
-                                ),
-                                child: Text(
-                                  m,
-                                  style: TextStyle(
-                                    color: active
-                                        ? Colors.white
-                                        : Colors.grey[500],
-                                    fontSize: 13,
-                                    fontWeight: FontWeight.w600,
-                                  ),
-                                ),
-                              );
-                            }).toList(),
-                      ),
-                    ),
-
-                    const SizedBox(height: 16),
-
-                    // 4. Tabs (Stats, Insight, etc)
-                    SingleChildScrollView(
-                      scrollDirection: Axis.horizontal,
-                      child: Row(
+                  child: Column(
+                    children: [
+                      Text("Balance (Bulan Ini)",
+                          style: TextStyle(color: Colors.white70)),
+                      const SizedBox(height: 5),
+                      Text(formatCurrency(balance),
+                          style: const TextStyle(
+                              color: Colors.white,
+                              fontSize: 28,
+                              fontWeight: FontWeight.bold)),
+                      const SizedBox(height: 20),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          _buildTab("📊", "Stats", true),
-                          _buildTab("ılı", "Insight", false),
-                          _buildTab("📅", "Calendar", false),
-                          _buildTab("🔁", "Recurring", false),
+                          _buildStatItem("Income", totalIncome,
+                              Icons.arrow_downward, Colors.greenAccent),
+                          Container(
+                              width: 1, height: 40, color: Colors.white24),
+                          _buildStatItem("Expense", totalExpense,
+                              Icons.arrow_upward, Colors.redAccent),
                         ],
-                      ),
-                    ),
-
-                    const SizedBox(height: 24),
-
-                    // 5. Finance Health Card
-                    Container(
-                      padding: const EdgeInsets.all(20),
-                      decoration: BoxDecoration(
-                        color: Colors.white,
-                        borderRadius: BorderRadius.circular(24),
-                        border: Border.all(color: Colors.grey[100]!),
-                        boxShadow: [
-                          BoxShadow(
-                            color: Colors.grey.withOpacity(0.05),
-                            blurRadius: 10,
-                            offset: const Offset(0, 4),
-                          ),
-                        ],
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: [
-                              Row(
-                                children: [
-                                  const Text(
-                                    "Finance Health",
-                                    style: TextStyle(
-                                      fontWeight: FontWeight.bold,
-                                      fontSize: 15,
-                                    ),
-                                  ),
-                                  const SizedBox(width: 8),
-                                  Container(
-                                    padding: const EdgeInsets.symmetric(
-                                      horizontal: 8,
-                                      vertical: 2,
-                                    ),
-                                    decoration: BoxDecoration(
-                                      color: Colors.green[50],
-                                      borderRadius: BorderRadius.circular(6),
-                                    ),
-                                    child: Text(
-                                      "88%",
-                                      style: TextStyle(
-                                        color: Colors.green[700],
-                                        fontWeight: FontWeight.bold,
-                                        fontSize: 11,
-                                      ),
-                                    ),
-                                  ),
-                                ],
-                              ),
-                              Container(
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 10,
-                                  vertical: 4,
-                                ),
-                                decoration: BoxDecoration(
-                                  color: Colors.green[50],
-                                  borderRadius: BorderRadius.circular(20),
-                                  border: Border.all(color: Colors.green[200]!),
-                                ),
-                                child: Text(
-                                  "Exceptional",
-                                  style: TextStyle(
-                                    color: Colors.green[700],
-                                    fontSize: 11,
-                                    fontWeight: FontWeight.bold,
-                                  ),
-                                ),
-                              ),
-                            ],
-                          ),
-                          const SizedBox(height: 16),
-                          Row(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              // Progress Blocks
-                              Container(
-                                padding: const EdgeInsets.all(3),
-                                decoration: BoxDecoration(
-                                  border: Border.all(
-                                    color: Colors.green[300]!,
-                                    width: 2,
-                                  ),
-                                  borderRadius: BorderRadius.circular(8),
-                                ),
-                                child: Row(
-                                  children: List.generate(
-                                    8,
-                                    (i) => Container(
-                                      width: 10,
-                                      height: 28,
-                                      margin: const EdgeInsets.symmetric(
-                                        horizontal: 1,
-                                      ),
-                                      decoration: BoxDecoration(
-                                        color: i < 7
-                                            ? Colors.green[500]
-                                            : Colors.grey[200],
-                                        borderRadius: BorderRadius.circular(2),
-                                      ),
-                                    ),
-                                  ),
-                                ),
-                              ),
-                              const SizedBox(width: 16),
-                              Expanded(
-                                child: Column(
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: [
-                                    const Text(
-                                      "Outstanding financial health! Saving 80% with strong asset management.",
-                                      style: TextStyle(
-                                        fontSize: 12,
-                                        color: Colors.grey,
-                                        height: 1.3,
-                                      ),
-                                    ),
-                                    const SizedBox(height: 8),
-                                    Row(
-                                      children: [
-                                        const Text(
-                                          "🍏 80% saved",
-                                          style: TextStyle(
-                                            color: Colors.green,
-                                            fontWeight: FontWeight.bold,
-                                            fontSize: 12,
-                                          ),
-                                        ),
-                                        const Spacer(),
-                                        Icon(
-                                          Icons.info_outline,
-                                          size: 14,
-                                          color: Colors.grey[300],
-                                        ),
-                                      ],
-                                    ),
-                                  ],
-                                ),
-                              ),
-                            ],
-                          ),
-                        ],
-                      ),
-                    ),
-
-                    const SizedBox(height: 30),
-
-                    // 6. Expenses Header
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      crossAxisAlignment: CrossAxisAlignment.end,
-                      children: const [
-                        Text(
-                          "Expenses",
-                          style: TextStyle(
-                            fontSize: 18,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                        Text(
-                          "\$ 595",
-                          style: TextStyle(
-                            fontSize: 18,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      ],
-                    ),
-
-                    const SizedBox(height: 20),
-
-                    // 7. CHART SECTION (Donut + Legend)
-                    Row(
-                      crossAxisAlignment: CrossAxisAlignment.center,
-                      children: [
-                        // Custom Painted Donut Chart
-                        SizedBox(
-                          width: 140,
-                          height: 140,
-                          child: Stack(
-                            alignment: Alignment.center,
-                            children: [
-                              CustomPaint(
-                                size: const Size(140, 140),
-                                painter: DonutChartPainter(
-                                  colors: [
-                                    colorRed,
-                                    colorOrange,
-                                    colorYellow,
-                                    colorYellow,
-                                    colorGrayBg,
-                                  ],
-                                  stops: [
-                                    0.84,
-                                    0.09,
-                                    0.03,
-                                    0.03,
-                                    0.01,
-                                  ], // Total 1.0
-                                ),
-                              ),
-                              // Lubang tengah (Putih)
-                              Container(
-                                width: 60,
-                                height: 60,
-                                decoration: const BoxDecoration(
-                                  color: Colors.white,
-                                  shape: BoxShape.circle,
-                                ),
-                              ),
-                              // Floating Icons
-                              Positioned(
-                                top: 10,
-                                right: 10,
-                                child: _floatIcon("🧾"),
-                              ),
-                              Positioned(
-                                bottom: 20,
-                                left: 5,
-                                child: _floatIcon("🛒"),
-                              ),
-                            ],
-                          ),
-                        ),
-                        const SizedBox(width: 24),
-                        // Legend List
-                        Expanded(
-                          child: Column(
-                            children: const [
-                              _LegendItem(
-                                color: colorRed,
-                                label: "Bills & Fees",
-                                percent: "84%",
-                              ),
-                              _LegendItem(
-                                color: colorOrange,
-                                label: "Food & Drink",
-                                percent: "9%",
-                              ),
-                              _LegendItem(
-                                color: colorYellow,
-                                label: "Transport",
-                                percent: "3%",
-                              ),
-                              _LegendItem(
-                                color: colorYellow,
-                                label: "Groceries",
-                                percent: "3%",
-                              ),
-                              _LegendItem(
-                                color: Colors.grey,
-                                label: "----",
-                                percent: "0%",
-                                isMuted: true,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-
-                    const SizedBox(height: 30),
-
-                    // 8. Detail List (Bawah)
-                    Column(
-                      children: const [
-                        _DetailRow(
-                          percent: "84%",
-                          color: colorRed,
-                          icon: "🧾",
-                          title: "Bills & Fees",
-                          amount: "\$ 500",
-                        ),
-                        _DetailRow(
-                          percent: "9%",
-                          color: colorOrange,
-                          icon: "🍔",
-                          title: "Food & Drink",
-                          amount: "\$ 55",
-                        ),
-                        _DetailRow(
-                          percent: "3%",
-                          color: colorYellow,
-                          icon: "🚌",
-                          title: "Transport",
-                          amount: "\$ 20",
-                        ),
-                        _DetailRow(
-                          percent: "3%",
-                          color: colorYellow,
-                          icon: "🛒",
-                          title: "Groceries",
-                          amount: "\$ 20",
-                        ),
-                      ],
-                    ),
-                  ],
+                      )
+                    ],
+                  ),
                 ),
-              ),
+
+                const SizedBox(height: 30),
+
+                // 2. GRAFIK PIE (PENGELUARAN)
+                const Text("Pengeluaran per Kategori",
+                    style:
+                        TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+                const SizedBox(height: 20),
+
+                if (totalExpense > 0)
+                  Row(
+                    children: [
+                      // Grafik Kiri
+                      SizedBox(
+                        height: 150,
+                        width: 150,
+                        child: CustomPaint(
+                          painter: SimplePieChartPainter(
+                              data: chartData, total: totalExpense),
+                        ),
+                      ),
+                      const SizedBox(width: 20),
+                      // Legend Kanan
+                      Expanded(
+                        child: Column(
+                          children: chartData
+                              .take(4)
+                              .map((d) => _buildLegend(d))
+                              .toList(),
+                        ),
+                      )
+                    ],
+                  )
+                else
+                  Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.all(20),
+                    decoration: BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.circular(10)),
+                    child: const Center(
+                        child: Text("Belum ada pengeluaran bulan ini",
+                            style: TextStyle(color: Colors.grey))),
+                  ),
+
+                const SizedBox(height: 30),
+
+                // 3. DETAIL LIST
+                const Text("Detail Kategori",
+                    style:
+                        TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+                const SizedBox(height: 10),
+                ...chartData.map((d) => _buildDetailItem(d)),
+              ],
             ),
-          ],
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildStatItem(String label, double val, IconData icon, Color color) {
+    return Row(
+      children: [
+        Container(
+          padding: const EdgeInsets.all(8),
+          decoration:
+              BoxDecoration(color: Colors.white24, shape: BoxShape.circle),
+          child: Icon(icon, color: color, size: 20),
         ),
-      ),
+        const SizedBox(width: 10),
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(label,
+                style: const TextStyle(color: Colors.white70, fontSize: 12)),
+            Text(NumberFormat.compact(locale: 'id_ID').format(val),
+                style: const TextStyle(
+                    color: Colors.white, fontWeight: FontWeight.bold)),
+          ],
+        )
+      ],
     );
   }
 
-  Widget _buildTab(String icon, String label, bool active) {
-    return Container(
-      margin: const EdgeInsets.only(right: 8),
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-      decoration: BoxDecoration(
-        color: active ? colorPrimary : colorGrayBg,
-        borderRadius: BorderRadius.circular(12),
-      ),
-      child: Row(
-        children: [
-          Text(icon, style: const TextStyle(fontSize: 12)),
-          const SizedBox(width: 6),
-          Text(
-            label,
-            style: TextStyle(
-              color: active ? Colors.white : Colors.grey[500],
-              fontSize: 12,
-              fontWeight: FontWeight.w600,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _floatIcon(String emoji) {
-    return Container(
-      padding: const EdgeInsets.all(6),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        shape: BoxShape.circle,
-        boxShadow: [
-          BoxShadow(color: Colors.black.withOpacity(0.1), blurRadius: 4),
-        ],
-      ),
-      child: Text(emoji, style: const TextStyle(fontSize: 10)),
-    );
-  }
-}
-
-// --- WIDGET PENDUKUNG ---
-
-class _LegendItem extends StatelessWidget {
-  final Color color;
-  final String label;
-  final String percent;
-  final bool isMuted;
-
-  const _LegendItem({
-    required this.color,
-    required this.label,
-    required this.percent,
-    this.isMuted = false,
-  });
-
-  @override
-  Widget build(BuildContext context) {
+  Widget _buildLegend(Map<String, dynamic> data) {
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 4),
       child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Row(
-            children: [
-              Container(
-                width: 8,
-                height: 8,
-                decoration: BoxDecoration(
-                  color: isMuted ? Colors.grey[300] : color,
-                  shape: BoxShape.circle,
-                ),
-              ),
-              const SizedBox(width: 8),
-              Text(
-                label,
-                style: TextStyle(
-                  fontSize: 11,
-                  color: Colors.grey[600],
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-            ],
-          ),
-          Text(
-            percent,
-            style: TextStyle(
-              fontSize: 11,
-              fontWeight: FontWeight.w600,
-              color: Colors.grey[500],
-            ),
-          ),
+          CircleAvatar(radius: 5, backgroundColor: data['color']),
+          const SizedBox(width: 8),
+          Expanded(
+              child: Text(data['name'], style: const TextStyle(fontSize: 12))),
+          Text("${(data['percent'] as double).toStringAsFixed(1)}%",
+              style:
+                  const TextStyle(fontWeight: FontWeight.bold, fontSize: 12)),
         ],
       ),
     );
   }
-}
 
-class _DetailRow extends StatelessWidget {
-  final String percent;
-  final Color color;
-  final String icon;
-  final String title;
-  final String amount;
-
-  const _DetailRow({
-    required this.percent,
-    required this.color,
-    required this.icon,
-    required this.title,
-    required this.amount,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+  Widget _buildDetailItem(Map<String, dynamic> data) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.all(15),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(12),
+        boxShadow: [
+          BoxShadow(color: Colors.grey.withOpacity(0.05), blurRadius: 5)
+        ],
+      ),
       child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Row(
-            children: [
-              // Badge Persen
-              Container(
-                width: 45,
-                padding: const EdgeInsets.symmetric(vertical: 4),
-                alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  color: color,
-                  borderRadius: BorderRadius.circular(6),
-                ),
-                child: Text(
-                  percent,
-                  style: const TextStyle(
-                    color: Colors.white,
-                    fontSize: 11,
-                    fontWeight: FontWeight.bold,
-                  ),
-                ),
-              ),
-              const SizedBox(width: 12),
-              // Icon & Title
-              Row(
-                children: [
-                  Text(
-                    icon,
-                    style: TextStyle(fontSize: 16, color: color),
-                  ), // Emoji diwarnai dengan text color trick kalau font mendukung, atau default
-                  const SizedBox(width: 8),
-                  Text(
-                    title,
-                    style: const TextStyle(
-                      fontWeight: FontWeight.bold,
-                      fontSize: 13,
-                      color: Color(0xFF333333),
-                    ),
-                  ),
-                ],
-              ),
-            ],
+          Container(
+            width: 40,
+            height: 40,
+            decoration: BoxDecoration(
+                color: (data['color'] as Color).withOpacity(0.2),
+                borderRadius: BorderRadius.circular(8)),
+            child: Icon(Icons.category, color: data['color']),
           ),
-          Text(
-            amount,
-            style: const TextStyle(
-              fontWeight: FontWeight.bold,
-              fontSize: 13,
-              color: Color(0xFF333333),
+          const SizedBox(width: 15),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(data['name'],
+                    style: const TextStyle(
+                        fontWeight: FontWeight.bold, fontSize: 14)),
+                const SizedBox(height: 4),
+                LinearProgressIndicator(
+                  value: (data['percent'] as double) / 100,
+                  backgroundColor: Colors.grey[100],
+                  valueColor: AlwaysStoppedAnimation(data['color']),
+                  minHeight: 4,
+                ),
+              ],
             ),
           ),
+          const SizedBox(width: 10),
+          Text(formatCurrency(data['amount']),
+              style:
+                  const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
         ],
       ),
     );
   }
 }
 
-// --- CUSTOM PAINTER UNTUK CHART (Meniru CSS Conic Gradient) ---
-class DonutChartPainter extends CustomPainter {
-  final List<Color> colors;
-  final List<double> stops; // Persentase masing-masing slice (0.84, 0.09, dst)
+// Painter Sederhana agar tidak error matematika
+class SimplePieChartPainter extends CustomPainter {
+  final List<Map<String, dynamic>> data;
+  final double total;
 
-  DonutChartPainter({required this.colors, required this.stops});
+  SimplePieChartPainter({required this.data, required this.total});
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -658,19 +351,31 @@ class DonutChartPainter extends CustomPainter {
     final radius = size.width / 2;
     final rect = Rect.fromCircle(center: center, radius: radius);
 
-    double startAngle = -math.pi / 2; // Mulai dari jam 12
+    double startAngle = -math.pi / 2;
 
-    for (int i = 0; i < colors.length; i++) {
-      final sweepAngle = (stops[i] * 2 * math.pi);
+    // Paint Background (jika kosong)
+    final bgPaint = Paint()
+      ..color = Colors.grey[200]!
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 20;
+    canvas.drawCircle(center, radius - 10, bgPaint);
+
+    if (total <= 0) return;
+
+    for (var item in data) {
+      double sweepAngle = (item['amount'] / total) * 2 * math.pi;
+
       final paint = Paint()
-        ..color = colors[i]
-        ..style = PaintingStyle.fill;
+        ..color = item['color']
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 25
+        ..strokeCap = StrokeCap.butt;
 
-      canvas.drawArc(rect, startAngle, sweepAngle, true, paint);
+      canvas.drawArc(rect.deflate(12.5), startAngle, sweepAngle, false, paint);
       startAngle += sweepAngle;
     }
   }
 
   @override
-  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => true;
 }

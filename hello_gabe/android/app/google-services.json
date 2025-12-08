@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393695612680",
+    "project_id": "hello-gabe-finance",
+    "storage_bucket": "hello-gabe-finance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393695612680:android:a94317edf072b0246be6bd",
+        "android_client_info": {
+          "package_name": "com.example.hello_gabe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWmI7tLr_XzO3jIwAP7JWq-BgZeE98zww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
